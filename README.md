@@ -1,6 +1,6 @@
 # Big Walk Wiki & Guides
 
-A dependency-free, multi-page static site prepared for GitHub Pages and the `bigwalkgames.com` custom domain.
+A dependency-free, multi-page static site prepared for GitHub Pages and the [bigwalkgames.com](https://bigwalkgames.com/) custom domain.
 
 ## Included
 
@@ -16,7 +16,7 @@ A dependency-free, multi-page static site prepared for GitHub Pages and the `big
 
 Upload the project to a GitHub repository, then enable **Settings → Pages → Deploy from a branch** and select the repository root.
 
-All page links are relative, so the site works on both a custom domain and a GitHub project subpath. Canonical and sitemap URLs currently target `https://bigwalkgames.com/`; change those values before publishing under a different domain.
+All page links are relative, so the site works on both a custom domain and a GitHub project subpath. Canonical and sitemap URLs currently target [https://bigwalkgames.com/](https://bigwalkgames.com/); change those values before publishing under a different domain.
 
 ## Media
 
